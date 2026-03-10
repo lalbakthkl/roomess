@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Mess \u0026 Room Expense Manager",
+  "description": "A comprehensive tool to manage shared mess and room expenses with an in-built calculator, member-wise purchase history, and PDF export.",
+  "requestFramePermissions": []
+}
